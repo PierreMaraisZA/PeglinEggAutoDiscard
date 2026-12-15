@@ -1,0 +1,9 @@
+{
+  "name": "PeglinEggAutoDiscard",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/PierreMaraisZA/PeglinEggAutoDiscard",
+  "description": "Spends a discard on the Egg orb automatically when it is drawn in battle, so it is not shot and broken by accident.",
+  "dependencies": [
+    "BepInEx-BepInExPack_Peglin-5.4.2100"
+  ]
+}
